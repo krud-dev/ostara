@@ -8,7 +8,7 @@ plugins {
   id("org.springframework.boot") version "3.1.2"
   id("io.spring.dependency-management") version "1.1.2"
   kotlin("jvm") version "1.9.0"
-  kotlin("plugin.spring") version "1.9.0"
+  kotlin("plugin.spring") version "1.9.25"
   jacoco
   id("org.sonarqube") version "4.3.0.3225"
   `maven-publish`
