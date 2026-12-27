@@ -14,7 +14,7 @@ plugins {
   `maven-publish`
   id("io.github.gradle-nexus.publish-plugin") version "2.0.0-rc-1"
   signing
-  id("org.jetbrains.dokka") version "1.8.20"
+  id("org.jetbrains.dokka") version "1.9.20"
 }
 
 group = "dev.ostara"
